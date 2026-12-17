@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AETHER ARCH — Студия архитектурного проектирования</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background-color: #070b14;
+      color: #f8fafc;
+      min-height: 100vh;
+      position: relative;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80') center / cover no-repeat;
+      opacity: 0.3;
+      filter: blur(2px);
+    }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(180deg, rgba(7, 11, 20, 0.72), rgba(7, 11, 20, 0.9));
+    }
+    .glass {
+      background: rgba(15, 23, 42, 0.62);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(0, 229, 255, 0.35);
+      box-shadow: 0 14px 35px rgba(0, 0, 0, 0.55);
+    }
+  </style>
+</head>
+<body class="d-flex flex-column">
+
+  <nav class="navbar navbar-expand-lg navbar-dark glass sticky-top py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4 text-info" href="index.html">AETHER <span class="text-white">ARCH</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-2 mt-3 mt-lg-0">
+          <li class="nav-item"><a class="nav-link active text-info fw-semibold" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="residential.html">Жилые дома</a></li>
+          <li class="nav-item"><a class="nav-link" href="public.html">Общественные здания</a></li>
+          <li class="nav-item"><a class="nav-link" href="bureau.html">Бюро</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-outline-info px-3" href="order.html">Заказать проект</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="flex-grow-1 py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center mb-5">
+        <div class="col-lg-6">
+          <div class="glass rounded-4 p-4 p-md-5">
+            <span class="badge rounded-pill text-bg-info mb-3">Архитектурное бюро полного цикла</span>
+            <h1 class="display-5 fw-bold mb-3">Проектируем пространства <span class="text-info">будущего</span></h1>
+            <p class="lead text-light opacity-75 mb-4">
+              Создаём жилые дома, виллы, бизнес-центры и культурные павильоны. Сочетаем выразительную геометрию стекла и бетона, продуманную эргономику и энергоэффективные инженерные решения.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="order.html" class="btn btn-info fw-semibold px-4 py-2 shadow">Заказать проект</a>
+              <a href="residential.html" class="btn btn-outline-light px-4 py-2">Смотреть дома</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div id="archCarousel" class="carousel slide glass rounded-4 overflow-hidden" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" style="height: 380px; object-fit: cover;" alt="Вилла Horizon" />
+                <div class="carousel-caption glass rounded-3 p-2 d-none d-md-block">
+                  <h6 class="mb-0 fw-bold text-info">Резиденция «Horizon Glass» — 420 м²</h6>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" style="height: 380px; object-fit: cover;" alt="Павильон" />
+                <div class="carousel-caption glass rounded-3 p-2 d-none d-md-block">
+                  <h6 class="mb-0 fw-bold text-info">Культурный павильон «Aura Gallery»</h6>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" style="height: 380px; object-fit: cover;" alt="Бизнес-центр" />
+                <div class="carousel-caption glass rounded-3 p-2 d-none d-md-block">
+                  <h6 class="mb-0 fw-bold text-info">Бизнес-хаб «Vektor Tower» — 18 этажей</h6>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#archCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#archCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-3 text-center mb-5">
+        <div class="col-6 col-md-3">
+          <div class="glass rounded-4 p-4 h-100 shadow-lg">
+            <div class="fs-2 fw-bold text-info">12+</div>
+            <div class="small text-light opacity-75">Лет опыта</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="glass rounded-4 p-4 h-100 shadow-lg">
+            <div class="fs-2 fw-bold text-info">84</div>
+            <div class="small text-light opacity-75">Реализованных проекта</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="glass rounded-4 p-4 h-100 shadow-lg">
+            <div class="fs-2 fw-bold text-info">140 000 м²</div>
+            <div class="small text-light opacity-75">Спроектировано</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="glass rounded-4 p-4 h-100 shadow-lg">
+            <div class="fs-2 fw-bold text-info">19</div>
+            <div class="small text-light opacity-75">Наград и премий</div>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="fw-bold mb-4 border-bottom border-info border-opacity-50 pb-2">Направления работы</h2>
+      <div class="row g-4 mb-5">
+        <div class="col-md-4">
+          <div class="glass rounded-4 p-4 h-100">
+            <h4 class="fw-bold text-info">Жилые дома</h4>
+            <p class="text-light opacity-75">Индивидуальные коттеджи, таунхаусы и загородные виллы с учётом инсоляции, рельефа участка и комфорта всей семьи.</p>
+            <a href="residential.html" class="btn btn-sm btn-outline-info">Перейти к жилым домам</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="glass rounded-4 p-4 h-100">
+            <h4 class="fw-bold text-info">Общественные здания</h4>
+            <p class="text-light opacity-75">Офисные комплексы, образовательные центры, галереи и коммерческие пространства с продуманной логистикой потоков.</p>
+            <a href="public.html" class="btn btn-sm btn-outline-info">Перейти к объектам</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="glass rounded-4 p-4 h-100">
+            <h4 class="fw-bold text-info">BIM и надзор</h4>
+            <p class="text-light opacity-75">3D-моделирование конструкций и инженерных сетей, подготовка рабочей документации и авторский контроль на стройке.</p>
+            <a href="bureau.html" class="btn btn-sm btn-outline-info">О нашем бюро</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass rounded-4 p-4 p-md-5">
+        <h3 class="fw-bold mb-4">Этапы проектирования</h3>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <h5 class="text-info">1. Анализ участка</h5>
+            <p class="small text-light opacity-75 mb-0">Изучаем рельеф, геологию, ориентацию по сторонам света и строительные нормы.</p>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <h5 class="text-info">2. Концепция и 3D</h5>
+            <p class="small text-light opacity-75 mb-0">Разрабатываем планировки, форму фасадов, материалы и реалистичную визуализацию.</p>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <h5 class="text-info">3. Чертежи (АР / КР)</h5>
+            <p class="small text-light opacity-75 mb-0">Готовим полный пакет архитектурных, конструктивных и инженерных решений.</p>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <h5 class="text-info">4. Авторский надзор</h5>
+            <p class="small text-light opacity-75 mb-0">Сопровождаем строительство, чтобы итоговое здание совпало с проектом.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="glass py-4 mt-auto">
+    <div class="container">
+      <div class="row g-3 align-items-center text-center text-md-start">
+        <div class="col-md-4">
+          <div class="fw-bold text-info fs-5">AETHER <span class="text-white">ARCH</span></div>
+          <div class="small text-light opacity-75">Студия архитектурного проектирования</div>
+        </div>
+        <div class="col-md-4 text-md-center small">
+          <a href="index.html" class="text-light text-decoration-none me-2">Главная</a>
+          <a href="residential.html" class="text-light text-decoration-none me-2">Жилые дома</a>
+          <a href="public.html" class="text-light text-decoration-none me-2">Общественные</a>
+          <a href="bureau.html" class="text-light text-decoration-none me-2">Бюро</a>
+          <a href="order.html" class="text-info text-decoration-none">Заказать</a>
+        </div>
+        <div class="col-md-4 text-md-end small text-light opacity-75">
+          hello@aether-arch.example • +996 (555) 120-450
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
